@@ -1,0 +1,14 @@
+__pycache__/ 
+*.pyc 
+.ipynb_checkpoints/ 
+*_files/ 
+*.rst 
+*.rth 
+*.db 
+*.dbb 
+*.emat 
+*.esav 
+*.full 
+*.log 
+*.err 
+*.mntr

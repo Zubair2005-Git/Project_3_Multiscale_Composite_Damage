@@ -1,0 +1,4 @@
+Layup_Name,Ex0_GPa,Ey0_GPa,Gxy0_GPa,nuxy0,FPF_Ply,FPF_Strain_pct,FPF_Stress_MPa,ULF_Strain_pct,Ultimate_Strength_MPa
+Quasi-Isotropic [0/+45/-45/90]s,51.06,51.06,19.77,0.2915,90°,0.47,230.59,1.55,662.30
+Cross-Ply [0/90]2s,68.83,68.83,6.60,0.0450,90°,0.44,279.53,1.54,978.67
+Axial-Biased [0_2/+45/-45]s,74.90,23.73,19.77,0.6058,45°,0.68,452.77,1.57,1037.28
